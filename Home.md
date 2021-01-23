@@ -1,3 +1,3 @@
 Welcome to the public-releases wiki!
 
-[Press me!!!](public-releases/1-22-21/index.html)
+[Link to demo](https://kylorenpai.github.io/public-releases/)
